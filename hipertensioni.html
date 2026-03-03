@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hipertensioni</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+<h1>Hipertensioni</h1>
+<button onclick="toggleMode()">🌙 Dark Mode</button>
+</header>
+
+<nav>
+<a href="index.html">Kryefaqja</a>
+<a href="diabeti.html">Diabeti</a>
+<a href="hemorragjia.html">Hemorragjia</a>
+</nav>
+
+<section>
+<div class="container">
+
+<div class="card">
+<h2>Përshkrimi i Detajuar</h2>
+<p>
+Hipertensioni është rritje e vazhdueshme e presionit të gjakut mbi 140/90 mmHg.
+Është një nga faktorët kryesorë të rrezikut për sëmundje kardiovaskulare.
+</p>
+
+<h3>Shkaqet Kryesore</h3>
+<ul>
+<li>Trashëgimia</li>
+<li>Mbipesha</li>
+<li>Konsumi i lartë i kripës</li>
+<li>Stresi kronik</li>
+<li>Mungesa e aktivitetit fizik</li>
+<li>Duhani dhe alkooli</li>
+</ul>
+
+<h3>Simptomat</h3>
+<ul>
+<li>Dhimbje koke</li>
+<li>Marramendje</li>
+<li>Turbullim shikimi</li>
+<li>Rrahje të shpejta të zemrës</li>
+</ul>
+
+<h3>Komplikacionet</h3>
+<ul>
+<li>Infarkt</li>
+<li>Dëmtim i veshkave</li>
+<li>Hemorragji cerebrale</li>
+</ul>
+</div>
+<div class="card">
+<h2>Statistika Vizuale</h2>
+<canvas id="chart"></canvas>
+</div>
+
+<div class="card">
+<h2>Parandalimi</h2>
+<p>
+Reduktim i kripës, aktivitet fizik, ndalim i duhanit dhe kontroll i rregullt.
+</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+Klasa X-K | Qemal Stafa
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+new Chart(document.getElementById("chart"),{
+type:"bar",
+data:{
+labels:["Global","Europë","Shqipëri"],
+datasets:[{
+label:"Raste (në milionë)",
+data:[1200,300,0.4],
+backgroundColor:["#ff7b54","#764ba2","#00d4ff"]
+}]
+}
+});
+</script>
+
+</body>
+</html>

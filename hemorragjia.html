@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hemorragjia Cerebrale</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+<h1>Hemorragjia Cerebrale</h1>
+<button onclick="toggleMode()">🌙</button>
+</header>
+
+<nav>
+<a href="index.html">Kryefaqja</a>
+<a href="hipertensioni.html">Hipertensioni</a>
+<a href="diabeti.html">Diabeti</a>
+</nav>
+
+<section>
+<div class="container">
+
+<div class="card">
+<h2>Përshkrimi i Detajuar</h2>
+<p>
+Hemorragjia cerebrale është gjakderdhje brenda trurit për shkak të çarjes së një ene gjaku.
+Është emergjencë mjekësore që kërkon trajtim të menjëhershëm.
+</p>
+
+<h3>Shkaqet</h3>
+<ul>
+<li>Hipertensioni i pakontrolluar</li>
+<li>Trauma në kokë</li>
+<li>Aneurizma</li>
+<li>Çrregullime të koagulimit</li>
+</ul>
+
+<h3>Simptomat</h3>
+<ul>
+<li>Dhimbje koke e papritur</li>
+<li>Humbje e vetëdijes</li>
+<li>Dobësi në njërën anë të trupit</li>
+<li>Vështirësi në të folur</li>
+</ul>
+
+<h3>Komplikacionet</h3>
+<ul>
+<li>Paralizë</li>
+<li>Dëmtim neurologjik</li>
+<li>Vdekje</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Statistika Vizuale</h2>
+<canvas id="chart"></canvas>
+</div>
+
+<div class="card">
+<h2>Parandalimi</h2>
+<p>
+Kontrolli i tensionit të gjakut është masa kryesore parandaluese.
+</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+Klasa X-K | Qemal Stafa
+</footer>
+
+<script src="script.js"></script>
+
+<script>
+new Chart(document.getElementById("chart"),{
+type:"doughnut",
+data:{
+labels:["Hemorragjike","Iskemike"],
+datasets:[{
+data:[15,85],
+backgroundColor:["#ff7b54","#00d4ff"]
+}]
+}
+});
+</script>
+
+</body>
+</html>
